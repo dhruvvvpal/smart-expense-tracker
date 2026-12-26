@@ -1,0 +1,1 @@
+[2026-12-27 00:27:35] Row 9 skipped (could not convert string to float: ''): {'date': '2026-12-07', 'description': 'bad row missing price', 'amount': ''}
